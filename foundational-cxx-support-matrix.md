@@ -22,7 +22,7 @@ visualization.
 |-----------------|------------------------|--------------|-------------|
 | Alpine          | >= 3.22                | 2026-11-02   | 2027-05-01 |
 | Debian          | >= 13                  | 2026-08-10   | 2028-08-09 |
-| Fedora          | >= 43                  | 2026-09-17   | 2026-12-10 |
+| Fedora          | >= 44                  | 2026-12-10   | 2027-06-02 |
 | openSUSE        | >= Leap 16.0           | 2026-05-01   | 2027-10-31 |
 | Ubuntu LTS      | >= 22.04               | 2025-06-04   | 2027-05-01 |
 | RHEL            | >= 9                   | 2024-07-01   | 2027-06-01 |
@@ -120,7 +120,7 @@ This table charts the default package version from major Linux distributions
 that comes with a standard install on our oldest supported distro major version,
 along with the resulting minimum supported version across all distros.
 
-NOTE: This table should be audited again on or after 2026-12-10.
+NOTE: This table should be audited again on or after 2027-05-01.
 
 | Distribution (Oldest Supported) | C++ Version | CMake       | GCC         | Clang       | glibc       | musl         |
 |---------------------------------|-------------|-------------|-------------|-------------|-------------|--------------|
