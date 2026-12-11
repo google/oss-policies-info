@@ -22,7 +22,7 @@ visualization.
 |-----------------|------------------------|--------------|-------------|
 | Alpine          | >= 3.22                | 2026-11-02   | 2027-05-01 |
 | Debian          | >= 13                  | 2026-08-10   | 2028-08-09 |
-| Fedora          | >= 43                  | 2026-09-17   | 2026-12-10 |
+| Fedora          | >= 44                  | 2026-12-10   | 2027-06-02 |
 | openSUSE        | >= Leap 16.0           | 2026-05-01   | 2027-10-31 |
 | Ubuntu LTS      | >= 22.04               | 2025-06-04   | 2027-05-01 |
 | RHEL            | >= 9                   | 2024-07-01   | 2027-06-01 |
@@ -120,13 +120,13 @@ This table charts the default package version from major Linux distributions
 that comes with a standard install on our oldest supported distro major version,
 along with the resulting minimum supported version across all distros.
 
-NOTE: This table should be audited again on or after 2026-12-10.
+NOTE: This table should be audited again on or after 2027-05-01.
 
 | Distribution (Oldest Supported) | C++ Version | CMake       | GCC         | Clang       | glibc       | musl         |
 |---------------------------------|-------------|-------------|-------------|-------------|-------------|--------------|
 | Alpine (3.22)                   | 17          | 3.31        | 14.2        | 20.1        | N/A         | 1.2.5        |
 | Debian (13)                     | 17          | 3.31        | 14.2        | 19.0        | 2.41        | 1.2.5        |
-| Fedora (43)                     | 17          | 3.31        | 15.2        | 21.1        | 2.42        | 1.2.6        |
+| Fedora (44)                     | 17          | 4.3         | 16.2        | 22.1        | 2.43        | 1.2.5        |
 | openSUSE (Leap 16.0)            | 17          | 4.3.4       | 15.0        | 22.0        | 2.43        | N/A          |
 | RHEL / RockyLinux (9)           | 17          | 3.31        | 11.5        | 21.1        | 2.34        | N/A          |
 | Ubuntu LTS (22.04)              | 17          | 3.22        | 11.2        | 14.0        | 2.35        | 1.2.5        |
