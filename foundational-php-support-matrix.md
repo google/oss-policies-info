@@ -19,8 +19,8 @@ Generally speaking, Composer configuration should be automatic.
 
 | Dimension   | Supported Version | Last Changed | Next Change [^next-change] |
 |-------------|-------------------|--------------|----------------------------|
-| PHP Version | >= 8.2            | 2024-12-17   | 2026-12-31                 |
-| Composer    | >= 2.11           | 2026-11-02   | 2026-12-31                 |
+| PHP Version | >= 8.3            | 2026-12-31   | 2027-12-31                 |
+| Composer    | >= 2.11           | 2026-11-02   | 2027-04-01                 |
 
 [^next-change]: This is an estimated date. The actual date may change if the
 vendor (or community, as applicable) extends or shortens the lifetime of the
