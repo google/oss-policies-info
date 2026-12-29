@@ -66,7 +66,7 @@ page shows Chrome's support timelines.
 | Dimension         | Supported Version      | Last Changed | Next Change [^next-change] |
 |-------------------|------------------------|--------------|-------------|
 | Xcode             | >= 27                  | 2026-09-17   | 2027-09-15 |
-| macOS (target)    | >= 13 (Ventura)        | 2026-09-17   | 2027-01-01 |
+| macOS (target)    | >= 13 (Ventura)        | 2026-09-17   | 2027-07-01 |
 | iOS  (target)     | >= 17                  | 2026-09-17   | 2027-09-15 |
 
 ## Android NDK
